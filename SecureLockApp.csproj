@@ -1,0 +1,97 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows7.0</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <AssemblyName>OnyxLock</AssemblyName>
+    <RootNamespace>SecureLockApp</RootNamespace>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <Optimize>false</Optimize>
+    <StartupObject>SecureLockApp.Program</StartupObject>
+    <PlatformTarget>x86</PlatformTarget>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <!-- Allow obsolete APIs still used (WebClient, WebRequest, FtpWebRequest) -->
+    <!-- SYSLIB0021 = RNGCryptoServiceProvider obsolete                        -->
+    <!-- SYSLIB0041 = Rfc2898DeriveBytes ctor obsolete                         -->
+    <!-- CS0618     = ContextMenu/MenuItem obsolete                             -->
+    <!-- CS4014     = unawaited async call                                      -->
+    <!-- CS0114     = hides inherited member (MyVideosGrid.Refresh fix)         -->
+    <NoWarn>SYSLIB0014;SYSLIB0010;SYSLIB0001;SYSLIB0021;SYSLIB0041;CA1416;CS0618;CS4014;WFO1000;CS0114;CS8632</NoWarn>
+  </PropertyGroup>
+
+  <!-- ── Fix: "Two output file names resolved to the same output path"      -->
+  <!-- Root cause: SDK auto-discovers Form1.resx and ALSO generates a second -->
+  <!-- resource for Form1.Designer.cs (partial class). We disable ALL auto   -->
+  <!-- EmbeddedResource discovery and re-add only what we need explicitly.   -->
+  <PropertyGroup>
+    <EnableDefaultEmbeddedResourceItems>false</EnableDefaultEmbeddedResourceItems>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Only one explicit resource entry for Form1, linked to Form1.cs only -->
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+      <LogicalName>SecureLockApp.Form1.resources</LogicalName>
+    </EmbeddedResource>
+
+    <EmbeddedResource Include="Lovers.mp3" />
+    <EmbeddedResource Include="onycapital.jpeg" />
+    <EmbeddedResource Include="OnyxAdminPanel.resx" />
+    <EmbeddedResource Include="OnyxAdminWindow.resx" />
+    <EmbeddedResource Include="ReviewerGateForm.resx" />
+    <EmbeddedResource Include="sosovalue.jpeg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="Form1.cs" />
+    <Compile Update="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Update="Form1_LicenseGating.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Exclude legacy backend files -->
+    <Compile Remove="OnyxController_Backend.cs" />
+    <Compile Remove="OnyxLock.vbproj" />
+    <Compile Remove="OnyxLockApp.vbproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Remove="Lovers.mp3" />
+    <None Remove="onycapital.jpeg" />
+    <None Remove="sosovalue.jpeg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- JSON serialization -->
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <!-- Cryptography -->
+    <PackageReference Include="BouncyCastle.Cryptography" Version="2.6.2" />
+    <!-- Email -->
+    <PackageReference Include="MailKit" Version="4.17.0" />
+    <!-- Google OAuth -->
+    <PackageReference Include="Google.Apis.Auth" Version="1.74.0" />
+    <!-- Microsoft Identity / MSAL -->
+    <PackageReference Include="Microsoft.Identity.Client" Version="4.84.1" />
+    <!-- JWT -->
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.18.0" />
+    <!-- ConfigurationManager replacement for net10 -->
+    <PackageReference Include="Microsoft.Extensions.Configuration" Version="10.0.8" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="10.0.8" />
+    <!-- System.Management (WMI) for net10-windows -->
+    <PackageReference Include="System.Management" Version="10.0.8" />
+  </ItemGroup>
+
+  <!-- Copy appsettings.json to output -->
+  <ItemGroup>
+    <Content Include="appsettings.json">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+</Project>

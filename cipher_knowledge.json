@@ -1,0 +1,267 @@
+[
+  {
+    "Topic": "lock c app security system",
+    "Content": "Lock #C is an advanced security lock system with a built-in AI Educator named CIPHER. It provides access control, security education, and real-time AI assistance.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "what is onyxlock lock c app overview",
+    "Content": "OnyxLock Security Suite (Lock #C) is enterprise-grade Windows security software. It lets you lock your screen, encrypt files, block intruders, monitor activity, and protect your system — all in one app. It is trusted by thousands of users to guard their data. Available in Free, Standard, Pro, and Enterprise plans. A 7-day free trial is available on all paid plans.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "plans pricing free standard pro enterprise",
+    "Content": "OnyxLock has 4 plans:\n• FREE — Basic protection: password lock screen, failed attempt tracking,   2 app blockers, last 20 activity logs, 3 file encryptions/day, 1 device.\n• STANDARD — Full lock screen (PIN, custom key, auto-lock), AES-256 encryption,   folder hide & lock, secure file shredder, SHA-256 integrity check,   webcam intruder capture, screenshot on intrusion, max volume alarm,   app blocker, stealth mode, full activity log. 1 device.\n• PRO ★ — Everything in Standard + animated lock themes, cloud vault backup,   email alert on intrusion, GPS location log on breach, keylogger detection,   USB device blocking, priority support. 3 devices.\n• ENTERPRISE — Everything in Pro + remote wipe trigger, unlimited devices,   white-label/resell rights, custom branding, priority support.\nBilling: Monthly / 3 Months (-10%) / Yearly (-35%).",
+    "IsCustom": true
+  },
+  {
+    "Topic": "lock screen password pin custom key auto lock animated themes",
+    "Content": "OnyxLock Lock Screen features:\n• Password lock screen — available on ALL plans including Free.\n• PIN code unlock — Standard, Pro, Enterprise only.\n• Custom unlock key — Standard, Pro, Enterprise only.\n• Auto-lock timer — automatically locks after inactivity. Standard+ only.\n• Animated lock themes — beautiful lock screen animations. Pro & Enterprise only.\nTo set up: go to Settings → Lock Screen in the OnyxLock dashboard.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "file folder security encryption aes sha shredder hide",
+    "Content": "OnyxLock File & Folder Security features:\n• AES-256 file encryption — military-grade encryption. Free gets 3 files/day.   Standard/Pro/Enterprise get unlimited.\n• Folder hide & lock — completely hide folders from view. Standard+ only.\n• Secure file shredder — permanently deletes files so they cannot be recovered. Standard+ only.\n• SHA-256 integrity check — verifies files have not been tampered with. Standard+ only.\n• Cloud vault backup — encrypted backup to the cloud. Pro & Enterprise only.\nAES-256 is the same encryption standard used by governments and banks.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "intruder defense webcam capture screenshot alarm email gps remote wipe",
+    "Content": "OnyxLock Intruder Defense features:\n• Failed attempt tracking — logs every wrong password attempt. ALL plans.\n• Webcam intruder capture — takes a photo of anyone who fails to log in. Standard+.\n• Screenshot on intrusion — captures the screen on failed attempts. Standard+.\n• Max volume alarm — triggers loud alarm on intrusion. Standard+.\n• Email alert on intrusion — sends you an email when someone tries to break in. Pro+.\n• GPS location log on breach — logs the location of the device on breach. Pro+.\n• Remote wipe trigger — remotely erase your data if device is stolen. Enterprise only.\nThese features work together to catch and deter intruders.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "app blocker stealth mode activity log keylogger usb blocking monitoring",
+    "Content": "OnyxLock App Lock & Monitoring features:\n• App blocker — block specific apps from being opened. Free gets 2 apps,   Standard/Pro/Enterprise get unlimited.\n• Stealth mode — OnyxLock hides itself and runs invisibly in the background. Standard+.\n• Activity log & export — full log of all system activity. Free gets last 20 entries,   Standard+ gets full unlimited logs with export.\n• Keylogger detection — detects and alerts if a keylogger is installed. Pro+ only.\n• USB device blocking — prevents unauthorized USB devices from connecting. Pro+ only.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "support devices licensing white label resell custom branding",
+    "Content": "OnyxLock Support & Licensing:\n• Free & Standard — 1 device only.\n• Pro — up to 3 devices.\n• Enterprise — unlimited devices.\n• Priority support — Pro & Enterprise plans.\n• White-label / resell rights — Enterprise only. Sell OnyxLock under your own brand.\n• Custom branding — Enterprise only. Add your own logo and brand identity.\nFor Enterprise inquiries, use the Enterprise Inquiry button on the website.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "free trial how to start",
+    "Content": "OnyxLock offers a 7-day free trial on all paid plans (Standard, Pro, Enterprise). No risk. Click 'Start Free Trial' on the OnyxLock website to begin. You get full access to all features of your chosen plan during the trial.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "forgot password locked out cannot access",
+    "Content": "If you are locked out of OnyxLock:\n1. Use your backup unlock key if you set one (Standard+ feature).\n2. Check your registered email for a recovery option.\n3. Contact OnyxLock priority support (Pro/Enterprise users get faster response).\n4. For Free/Standard users, use the standard support channel.\nAlways set a backup unlock key when setting up — it prevents lockouts.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "how secure is onyxlock encryption",
+    "Content": "OnyxLock uses AES-256 encryption — the same standard used by the US military, banks, and governments worldwide. AES-256 has never been cracked by brute force. SHA-256 integrity checks ensure your files have not been altered. All data is encrypted locally on your device before any cloud backup.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "difference between pro and standard plan upgrade",
+    "Content": "Key differences between Standard and Pro:\n• Pro adds: animated lock themes, cloud vault backup, email alerts on intrusion,   GPS location logging, keylogger detection, USB device blocking, priority support.\n• Pro supports 3 devices vs Standard's 1 device.\n• Pro is ideal if you need remote monitoring and advanced threat detection.\nUpgrade anytime from your OnyxLock account dashboard.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "what is stealth mode how does it work",
+    "Content": "Stealth Mode in OnyxLock (Standard+ plans) makes the app invisible. It does not appear in the taskbar, system tray, or app list. It runs silently in the background, monitoring and protecting without detection. This is ideal for shared computers or when you do not want others to know the system is protected. Only you can access it with your master credentials.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "remote wipe what is it enterprise",
+    "Content": "Remote Wipe (Enterprise plan only) lets you erase all data on your device from anywhere in the world if it is lost or stolen. This protects sensitive business data from falling into the wrong hands. Trigger it from your OnyxLock admin dashboard remotely. Use this feature carefully — it is irreversible.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "webcam capture intruder photo how",
+    "Content": "Webcam Intruder Capture (Standard+ plans) automatically takes a photo using your device's webcam when someone enters the wrong password. The photo is saved in your OnyxLock activity log with a timestamp. Combined with Screenshot on Intrusion, you get full evidence of who tried to access your system.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "usb device blocking how to enable",
+    "Content": "USB Device Blocking (Pro & Enterprise) prevents unauthorized USB drives, keyboards, or other devices from connecting to your computer. This stops data theft via USB and blocks hardware keyloggers. Enable it in OnyxLock Settings → Security → USB Control. You can whitelist trusted devices so your own USB devices still work.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "activity log what is logged export",
+    "Content": "OnyxLock Activity Log records all security events:\n• Lock/unlock events with timestamps\n• Failed login attempts with photos (if webcam capture enabled)\n• File encryption and shredding events\n• App block events\n• USB connection attempts\n• Intrusion alerts\nFree plan: last 20 entries only. Standard+ : full history with export to CSV/PDF.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "lock screen how it works password pin tabs",
+    "Content": "OnyxLock uses a custom animated gold lock screen. It has two unlock methods accessible via tabs:\n• PASSWORD tab — type your master password.   Click the 🔒 eye icon to show/hide what you type.\n• PIN CODE tab — enter your 4-digit PIN on the numpad.   Auto-submits when all 4 digits are entered.\nPress Enter or click UNLOCK SYSTEM to verify. After unlocking you can go to Dashboard or Exit the app.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "failed attempts lockout alarm intruder",
+    "Content": "OnyxLock's security escalation system:\n• After 3 failed attempts: 30-second lockout cooldown.\n• After 6 failed attempts: Intruder Defense activates —   alarm sounds, screenshot taken, webcam photo captured.\n• After 9 failed attempts: Full lockout — must verify identity   using Master Code or Security Question.\nAll events are logged to the Activity Log.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "identity verification master code security question locked out",
+    "Content": "If fully locked out after too many attempts:\n1. Use Master Code — a special backup code you set up in Settings → Recovery Setup.\n2. Use Security Question — answer the question you chose during recovery setup.\nEither method lets you reset your password without losing your data.\nSet these up BEFORE you get locked out: Settings → Recovery Setup.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "password change update reset how to",
+    "Content": "To change your OnyxLock password:\n1. Unlock the system first.\n2. Go to Dashboard → Settings → Change Password.\n3. Enter your current password, then your new password twice.\n4. Minimum 4 characters required.\nYour password is stored as a SHA-256 hash — it is never saved in plain text.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "encrypt file how to use aes password",
+    "Content": "To encrypt a file in OnyxLock:\n1. Go to Dashboard → File Security → Encrypt/Decrypt tab.\n2. Click 'Select File' to choose the file.\n3. Click 'Encrypt' and enter an encryption password.\n4. The encrypted file is saved as filename.enc in the same folder.\nOnyxLock uses AES-256 with 100,000 PBKDF2 iterations — extremely secure.\nKeep your encryption password safe — without it the file cannot be recovered.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "decrypt file how to",
+    "Content": "To decrypt a file in OnyxLock:\n1. Go to Dashboard → File Security → Encrypt/Decrypt tab.\n2. Select the .enc file.\n3. Click 'Decrypt' and enter the same password used to encrypt.\n4. The decrypted file is saved with '_decrypted' added to the name.\nIf the password is wrong, you will get an error — no data is damaged.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "secure shred delete file permanently",
+    "Content": "Secure Shred permanently destroys a file beyond recovery:\n1. Select the file in File Security.\n2. Click 'Secure Shred'.\n3. Confirm the deletion.\nOnyxLock overwrites the file with random data before deleting it, making recovery impossible even with forensic tools. WARNING: This is irreversible. There is no undo.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "sha256 integrity check file tampered",
+    "Content": "The SHA-256 Integrity Check verifies a file has not been tampered with:\n1. Select the file in File Security.\n2. Click 'Check Integrity'.\n3. The SHA-256 hash of the file is displayed.\nCompare this hash to the original — if even one byte changed, the hash will be completely different. Useful for verifying downloaded software or backups.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "lock folder hide folder how to",
+    "Content": "To lock/hide a folder:\n1. Go to Dashboard → File Security → Lock Folders tab.\n2. Click 'Add Folder' and select the folder.\n3. Click 'Lock All' and enter your password.\n4. The folder becomes hidden and inaccessible in Windows Explorer.\nTo restore access: click 'Unlock All' and enter your password.\nNote: Folder locking uses Windows file attributes — works best combined with file encryption for full protection.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "app lock block application how to",
+    "Content": "To block an application from running:\n1. Go to Dashboard → App Lock.\n2. Either select a running process from the dropdown OR click 'Type Name' to enter manually.\n3. Click 'Block Selected'.\nOnyxLock monitors every 1.5 seconds and force-kills the app if it starts.\nTo remove a block: select it in the list and click 'Remove'.\nThe Free plan allows up to 2 blocked apps. Standard+ allows unlimited.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "security dashboard intel what shows",
+    "Content": "The Security Intelligence dashboard shows:\n• Total failed login attempts this session.\n• Number of intruder photos/screenshots captured.\n• Whether the alarm was triggered.\n• Total activity log entries.\n• Number of apps currently blocked.\nIt also shows a graph of failed attempts over time and the full live activity log. You can export logs to your Desktop as a .txt file.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "intruder gallery webcam screenshot photos",
+    "Content": "Every time an intruder triggers the alarm, OnyxLock:\n1. Takes a full screenshot of the screen.\n2. Captures a photo from your webcam (if connected).\nAll captures are stored in the Intruder Gallery (Dashboard → Intruder Gallery).\nYou can view full-size photos, delete individual captures, or clear all.\nPhotos are saved to: C:\\ProgramData\\Onyx\\intruders\\",
+    "IsCustom": true
+  },
+  {
+    "Topic": "settings what can i change configure",
+    "Content": "OnyxLock Settings (Dashboard → Settings) lets you:\n• Change Password — update your master password.\n• Unlock Mode — switch between Password and Key unlock.\n• Theme — Dark or Light mode.\n• Accent Color — choose from preset colors or pick custom.\n• Background Style — Minimal, Gradient, or Abstract.\n• Recovery Setup — set Master Code and Security Question for lockout recovery.\n• Alarm Settings — choose built-in or custom sound file.\n• Auto-Lock Timer — auto-lock after 1-120 minutes of inactivity (0 = off).\n• PIN Setup — set a 4-digit PIN as an alternative to your password.\n• Stealth Mode — toggle silent background protection.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "auto lock timer how to set",
+    "Content": "Auto-lock automatically locks the screen after a set time of inactivity:\n1. Go to Settings → Auto-Lock Timer.\n2. Set the number of minutes (1-120). Set to 0 to disable.\n3. Click Apply.\nThe timer resets every time you unlock the system. Recommended: 5-10 minutes for high-security environments.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "pin setup how to set 4 digit",
+    "Content": "To set up a PIN for quick unlock:\n1. Go to Dashboard → PIN Setup (or Settings → Quick PIN Setup).\n2. Enter your current master password to confirm identity.\n3. Enter your 4-digit PIN twice.\n4. Click Save PIN.\nYou can then use the PIN CODE tab on the lock screen instead of your password. Both password and PIN work simultaneously.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "alarm sound custom change how to",
+    "Content": "To change the alarm sound:\n1. Go to Settings → Alarm Settings.\n2. Click Browse to select any .wav or .mp3 file.\n3. Click Preview to test it.\n4. Or select a built-in sound from the dropdown.\nThe alarm plays on loop at maximum volume during an intrusion. OnyxLock prevents the alarm from being muted while active.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "startup auto start windows boot registry",
+    "Content": "OnyxLock automatically adds itself to Windows startup via the registry (HKCU\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Run). This means it launches and protects your system every time Windows boots. To disable auto-start: open Registry Editor and remove the OnyxLock entry from the Run key, or use Task Manager → Startup tab.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "stealth mode what is how to toggle",
+    "Content": "Stealth Mode makes OnyxLock run silently:\n• ON: No popup alerts on failed attempts. App runs invisibly.\n• OFF: Shows a message box on each wrong password attempt.\nToggle from: Dashboard → Stealth Mode card, or Settings → Stealth Mode.\nRecommended: Keep ON for maximum stealth — intruders won't know OnyxLock is watching them.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "activity log what is logged how to view export",
+    "Content": "OnyxLock logs all security events with timestamps:\n• Successful and failed unlock attempts.\n• Intruder detections and alarm triggers.\n• File encryptions, decryptions, and shreds.\n• App blocks and folder locks/unlocks.\n• Webcam and screenshot captures.\n• Stealth mode changes.\nView: Dashboard → Activity Log or Security Intel.\nExport: Click 'Export Logs' — saves to your Desktop as OnyxLog.txt.\nLogs are stored at: C:\\ProgramData\\OnyxLock\\activity.log",
+    "IsCustom": true
+  },
+  {
+    "Topic": "license plans upgrade how to",
+    "Content": "To upgrade your OnyxLock plan:\nGo to Dashboard → License & Plans.\nPlans available: Free, Standard, Pro ★, Enterprise.\nA 7-day free trial is available on all paid plans.\nYour current plan determines which features are available to you.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "where data stored files folders locations",
+    "Content": "OnyxLock stores data in these locations:\n• C:\\ProgramData\\OnyxLock\\ — main settings, logs, license.\n• C:\\ProgramData\\Onyx\\ — master code, security question, alarm sounds.\n• C:\\ProgramData\\Onyx\\intruders\\ — intruder webcam/screenshot captures.\n• C:\\ProgramData\\Onyx\\sounds\\ — custom alarm sound files.\nAll sensitive data (passwords, PINs) is stored as SHA-256 hashes — never in plain text.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "current user plan license",
+    "Content": "The current user is on the 'Standard' plan. License expires: 01 Jun 2026. To upgrade, go to Dashboard then License and Plans.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "failed attempts security status",
+    "Content": "Since the last unlock there have been 0 failed login attempt(s). The system has 0 app(s) blocked and 0 folder(s) locked.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "stealth mode current status",
+    "Content": "Stealth mode is currently ON.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "auto lock setting",
+    "Content": "Auto-lock is currently disabled.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "how to use system lock",
+    "Content": "Open 'System Lock' in the sidebar. Set your password on first use. Use PIN mode for quick 4-digit access. Enable Auto-lock in Settings to lock after inactivity. Enable Stealth Mode to hide OnyxLock from other users.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "how to use file security",
+    "Content": "Open 'File Security'. Select a file/folder and click Encrypt for AES-256 protection. Click Decrypt and enter your password to unlock. Use Shred File to permanently delete files. Encrypted files get a .onyx extension.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "how to use app lock",
+    "Content": "Open 'App Lock'. Click Add App and choose the .exe. Locked apps need your OnyxLock password to open. Remove apps from the list to unblock. Free plan: 2 apps max. Upgrade for unlimited.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "how to use stealth mode",
+    "Content": "Enable Stealth Mode to hide OnyxLock from taskbar and Alt+Tab. Use your secret Unlock Key to bring it back. OnyxLock keeps running in the background. Disable at any time from Settings.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "how to use intruder gallery",
+    "Content": "Every failed login triggers a webcam snapshot. View photos in 'Intruder Gallery'. Each photo is timestamped. Enable Email Alerts to receive photos in your inbox. Stored at C:\\ProgramData\\OnyxLock\\intruder\\",
+    "IsCustom": true
+  },
+  {
+    "Topic": "how to use cipher ai navigation commands",
+    "Content": "You can tell Cipher AI to navigate the app. Say: 'go to Settings', 'open Rewards', 'show Dashboard', 'go to File Security', 'open Intruder Gallery', 'go to About', 'go to Instructions', and so on. Cipher AI will navigate there instantly.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "how to use activity log",
+    "Content": "Open 'Activity Log' to see every OnyxLock action recorded. Filter by date or event type. Export as .txt or .csv. Logs stay local — never sent to any server.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "how to use settings",
+    "Content": "Open 'Settings' to change your master password, set auto-lock timeout, choose a lock theme, set your stealth Unlock Key, and enable email alerts or webcam capture. All changes take effect immediately.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "how to use license and plans",
+    "Content": "Open 'License & Plans' to view or upgrade your plan. Free, Standard, Pro, and Enterprise tiers are available. Enter your key in Settings after purchase. Earn Onyx Rewards points for discounts.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "how to use rewards",
+    "Content": "Open 'Rewards' to claim +2 Onyx daily. Earn +100 per referral, +50 per approved tweet, +1000-5000 on plan purchase. Redeem points for free months or discounts on the Rewards page.",
+    "IsCustom": true
+  },
+  {
+    "Topic": "about onyxlock",
+    "Content": "OnyxLock is a Windows security suite. Version 1.0.0. Built on .NET Framework 4.8. Encryption by BouncyCastle AES-256. AI by Groq (llama-3.3-70b). All data stored locally at C:\\ProgramData\\OnyxLock. Commercial license required for Pro/Enterprise features.",
+    "IsCustom": true
+  }
+]

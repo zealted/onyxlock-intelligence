@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="AxWMPLib\AxWindowsMediaPlayer.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="box.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Form1_LicenseGating.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FormIntro.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="LetsTrade.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="Newfeatures.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="OnyxAdminPanel.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="OnyxAdminWindow.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="OnyxCryptoDashboard.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="OnyxCryptoVault.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="OnyxPricingForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="Onyxsocialtasksui.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="ReviewerGateForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="SoSoValuePanel.cs">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Update="UserDetailForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
