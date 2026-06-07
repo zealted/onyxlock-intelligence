@@ -1,137 +1,189 @@
-Onyxcapital - OnyxLock Intelligence
-A Self-Learning Crypto Intelligence & Security Platform, Powered by SoSoValue API
+# 🔐 OnyxLock Intelligence
+### A Self-Learning Crypto Intelligence & Security Platform
+**Built by [@web3alphazl](https://x.com/web3alphazl) (Onyxcapital) · Powered by [SoSoValue API](https://sosovalue.com/developer)**
 
-Who We Are
 
-We are Onyxcapital a solo indie builder  pushing the boundaries of what a desktop application can be. **OnyxLock Intelligence** is not a demo or a prototype. It is a fully functioning, production-grade Windows desktop platform built entirely in **C# / .NET WinForms**, combining enterprise-grade system security with a live, AI-driven crypto intelligence suite by  powered by the **SoSoValue API**.
+![Platform](https://img.shields.io/badge/Platform-Windows-blue?style=flat-square)
+![Language](https://img.shields.io/badge/Language-C%23%20.NET-purple?style=flat-square)
+![API](https://img.shields.io/badge/Powered%20by-SoSoValue%20API-gold?style=flat-square)
+![AI](https://img.shields.io/badge/AI-Groq%20%7C%20LLaMA%203.3--70B-green?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Production-brightgreen?style=flat-square)
 
-This is one application. One vision. Built completely from scratch.
 
-🎬 Crypto Feed  AI-Moderated Community Video Platform
+## 🎥 Demo Video
 
-OnyxLock Intelligence includes a **built-in social video feed**  think TikTok, but exclusively for the crypto and trading community.
+[![Watch the Demo](https://img.youtube.com/vi/0mVkx-0cOhQ/maxresdefault.jpg)](https://youtu.be/0mVkx-0cOhQ)
 
-Users can post crypto-related video content directly inside the app. But here is where it gets serious: **every single video submission is screened by an external AI (Groq / LLaMA 3.3-70B) before it goes live.** The AI reads the video caption and description, then makes a binary decision  is this content genuinely about cryptocurrency, blockchain, DeFi, NFTs, or financial trading? If the answer is no, the post is **automatically rejected** with a reason. No human review needed. Non-crypto content never reaches the feed.
+> Click the thumbnail above to watch the full platform demo
 
-The platform also performs **visual frame extraction** from the video file itself using ffmpeg, enabling frame-level content scanning. This is a fully automated, AI-enforced content moderation pipeline — not a keyword filter. It reasons about the content.
 
-🤖 ZEAL AI The Fully Integrated Intelligence Layer
+## 📌 Overview
 
-ZEAL is our proprietary AI assistant, and it is not just a chatbot bolted onto the side. ZEAL is woven into every part of the platform.
+**OnyxLock Intelligence** is a production-grade Windows desktop application that merges enterprise-grade system security with a full live crypto intelligence platform. Built entirely in **C# / WinForms** from scratch — no templates, no frameworks.
 
- Floating from any screen a persistent ZEAL button lives on every panel. At any moment, regardless of what tab the user is on, they can open a floating ZEAL chat overlay and ask any question about the current market, their positions, or the signals on screen. ZEAL already knows the user's trading style, their favourite coins, preferred timeframes, and minimum confidence threshold because it was trained on that data.
+At its core is a **self-learning AI feedback loop**: the platform generates trading signals, tracks every outcome (win or loss), and continuously adjusts its own confidence model based on results — getting smarter with every trade.
 
-Trained on user behaviour every time the AI Signals page refreshes, ZEAL's knowledge base is updated with a live snapshot of the user's preferred signal types, their risk tolerance, and the coins they favour. This snapshot is persisted to disk so ZEAL carries memory of your style across sessions.
 
-Learns from your results every loss and every win feeds back into ZEAL's internal model weights (more on this below).
+## ✨ Key Features
 
-📡 AI Signals  Live Intelligence, Entry to Close
+### 🎬 Crypto Feed — AI-Moderated Community Video Platform
+- Users post crypto/trading video content inside the app
+- Every submission is screened by **Groq LLaMA 3.3-70B** before going live
+- AI reads the caption, reasons about the content, and **auto-rejects non-crypto posts**
+- Visual frame extraction via **ffmpeg** for frame-level content scanning
+- Zero human moderation required — fully automated pipeline
 
-The AI Signals page is the intelligence core of the platform. It pulls multi-timeframe momentum data via the SoSoValue API and synthesises it into actionable signals for every major coin. For each signal, the platform displays:
 
-- **Signal type**: STRONG BUY / BUY / HOLD / SELL / STRONG SELL
-- **Position direction**: LONG or SHORT
-- **Entry window and entry note** — specific price zones and reasoning
-- **Confidence score** with a live progress bar (colour-coded green, amber, red)
-- **RSI** — overbought / oversold status
-- **Stop Loss and Take Profit** levels — calculated, not guessed
-- **1H / 24H / 7D momentum** per coin
-- **Live WIN / LOSS / OPEN / EXPIRED badge** on every signal row
+### 📡 AI Signals — Live Multi-Timeframe Intelligence
+Powered by the **SoSoValue API**, signals are generated for every major coin with:
 
-Every signal is automatically tracked the moment it is generated. The system monitors live prices against each signal's TP and SL in real time. When price hits TP, the signal is closed as a **WIN**. When price hits SL, it is closed as a **LOSS**. Signals that neither hit within 48 hours are marked **EXPIRED**. The user can also manually mark results.
+| Field | Description |
+|---|---|
+| Signal | STRONG BUY / BUY / HOLD / SELL / STRONG SELL |
+| Position | LONG / SHORT |
+| Confidence | Live % score with learned weight adjustments applied |
+| Entry Window | Specific price zone and reasoning |
+| RSI | Overbought / Oversold status |
+| SL / TP | Calculated stop loss and take profit levels |
+| Momentum | 1H / 24H / 7D price change |
+| Status | WIN / LOSS / OPEN / EXPIRED — auto-tracked live |
 
-The platform shows a **live win rate, total correct, total wrong, and open count** at the top of the signals page  a real-time scorecard of the AI's performance.
+Every signal is **automatically monitored** against live prices. When price hits TP → **WIN**. When price hits SL → **LOSS**. Signals expire after 48h.
 
----
 
-## 🔥 ZEAL Alert System  High-Confidence Signal Interrupts
+### 🔥 ZEAL Alert System — Real-Time Signal Interrupts
+- When confidence crosses **77%**, a live popup fires on screen from any tab
+- Shows coin, signal, entry, SL, TP, and entry rationale
+- If the AI's own model has **recorded past losses** on that exact coin/timeframe/position — the alert turns **amber with a caution warning**: *"AI learned penalty — this setup has underperformed historically"*
 
-When a signal crosses **77% confidence**, ZEAL does not wait for the user to check the signals page. It fires a **live alert popup** directly on screen regardless of what tab the user is currently viewing. The popup shows the coin, signal type, entry price, SL, TP, and a one-line entry rationale.
 
-But it goes further: if the AI's own model weights have recorded **past losses on that exact coin, timeframe, and position type**, the alert changes colour from green to amber and shows a **caution warning**: *"AI learned penalty this setup has underperformed historically."* ZEAL is not just alerting you. It is warning you when its own past suggests you should be careful.
+### 🧠 Self-Learning AI Model — The Feedback Loop
 
----
+```
+Signal Generated → Tracked → Price Hits TP or SL → WIN or LOSS recorded
+       ↓
+AutoAnalyzeLosses() runs:
+  - Low confidence loss  → −12 confidence penalty on future signals
+  - Stop loss too tight  → −6 penalty + ATR correction rule written
+  - High-conf reversal   → −8 penalty + macro context rule written
+  - WIN                  → +4 bonus applied
 
-#Signal Journal — Full Documented Trading History
+       ↓
+ModelWeights saved to ai_model_weights.json
+       ↓
+Next signal refresh loads weights → confidence score already adjusted
+       ↓
+ZEAL AI chatbot reads correction rules → references them in conversation
+```
 
-Every signal the AI generates — win, loss, or expired — is logged in the **Signal Journal**. The journal shows every trade in sequence: coin, signal type, timeframe, exact entry price, SL, TP, result, close price, close reason, and timestamp.
+The confidence score displayed to the user **already has the learned weights baked in.** This is a genuine closed-loop learning system.
 
-Open and expired signals have manual **WIN / LOSS** close buttons so users can record their actual paper trade outcome if they acted on the signal manually.
 
-This is a complete, persistent, searchable record of every AI signal the platform has ever generated for that user.
+### 🤖 ZEAL AI — Platform-Wide Intelligence Layer
+- **Accessible from every screen** via floating overlay button
+- Knows the user's trading style, favourite coins, risk tolerance, preferred timeframes
+- Updated with a live snapshot of matching signals on every refresh
+- Persists knowledge across sessions via `zeal_knowledge.json`
+- **Position advisor** — sends open trades to AI and returns hold/close/add verdict per position
+- **Performance analyst** — analyses full trade history and returns structured feedback
+- References learned correction rules in conversation
 
----
 
-## 🧠 Self-Learning AI Model — The Feedback Loop
+### 🚀 Let's Trade — Full Paper Trading Engine
+- Market, Limit, and Advanced order types with leverage
+- **Live mark price per position** — updated every 5 seconds via SoSoValue API
+- Multiple positions open simultaneously, each tracked with its own live price feed
+- **TP/SL auto-trigger** — positions close automatically when price hits target
+- ZEAL AI position verdict displayed inline in the positions panel
+- Full trade history: entry, exit, PnL, PnL%, fees, leverage, timestamps
+- Performance Analysis tab with AI-driven review of all closed trades
+- **Everything persists across restarts** — positions, balance, history, chart drawings, AI verdicts
 
-This is the most technically significant feature of the platform. **OnyxLock Intelligence does not just generate signals. It learns from its own mistakes.**
 
-After every signal closes as a WIN or LOSS, the `AutoAnalyzeLosses` engine runs. It examines the closed trade and categorises the failure:
+### 📋 Signal Journal — Complete Documented History
+- Every signal ever generated — WIN, LOSS, EXPIRED — logged in full
+- Manual WIN/LOSS buttons for open signals
+- Running win rate, total correct, total wrong displayed live
+- Loss analysis notes written per trade explaining exactly why it failed
 
-- **Low confidence loss** — the signal had weak multi-timeframe alignment. Penalty: **−12 confidence points** applied to future signals of the same type on that coin.
-- **Tight stop loss** — the SL was too close for the asset's volatility. Penalty: **−6 points**. A correction rule is written: *"Increase SL buffer by 1.5× ATR for this asset."*
-- **High-confidence reversal** — the signal was strong but macro conditions overrode it. Penalty: **−8 points**. Correction rule: *"Check BTC dominance and Fear & Greed before entering altcoin longs."*
 
-Every WIN applies a **+4 bonus** to that coin/timeframe/position combination.
+### 📊 Market Intelligence Suite
+All powered by the **SoSoValue API**:
 
-These weights are stored in a local `ai_model_weights.json` file and loaded every time the signals page refreshes. The **confidence score shown to the user already has the learned weights applied.** If the AI has lost on ETH LONG 4H three times, the next ETH LONG 4H signal will show a lower confidence — automatically, silently, correctly.
+- 📈 **Live Market** — prices, 24H/7D change, market cap, volume, ATH, supply, dominance
+- 🏦 **BTC ETF Tracker** — live inflow/outflow for all major spot ETFs
+- 🌡️ **Market Heatmap** — visual tile map sized by cap, coloured by performance
+- 💹 **Price Ticker** — scrolling live ticker for any watchlist coin
+- 📐 **Multi-Chart** — up to 4 simultaneous TradingView charts
+- 💹 **Funding Rates** — live perpetual rates from Binance, Bybit & OKX
+- 🔥 **Liquidation Heatmap** — leveraged position cluster map across price levels
+- 🐳 **Whale Tracker** — real-time large on-chain transaction feed
+- 😱 **Sentiment Dashboard** — Fear & Greed, social volume, crowd psychology
+- 🌍 **Global Macro** — DXY, SPX, Gold, Treasury yields, Oil overlaid with crypto
+- ⛓️ **On-Chain Intelligence** — exchange flows, miner behaviour, LTH accumulation
+- 🏦 **Institutional Flow** — ETF flows, Grayscale, MicroStrategy tracker
+- 🔗 **Correlation Matrix** — coin-to-coin correlation grid
+- ⚡ **Smart Alerts** — multi-condition alert builder
+- 🧪 **Strategy Backtester** — test strategies against 1 year of historical data
+- 📉 **Position Sizer** — risk-based position sizing calculator
 
-The correction rules are also written to a persistent rules log and fed back into ZEAL's knowledge base so the chatbot can reference them in conversation.
 
-**This is a genuine feedback loop: signal → trade → result → penalty or bonus → adjusted confidence on next signal → informed ZEAL response.**
-
----
-
-## 🚀 Let's Trade — Full Paper Trading Engine
-
-**Let's Trade** is a complete paper trading simulator with live market data.
-
-- **Order entry** — Market, Limit, and Advanced order types with full leverage support
-- **Live positions panel** — every open position shows symbol, side (LONG/SHORT), entry price, live mark price (updated every 5 seconds via SoSoValue API), position size, unrealised PnL, and PnL %
-- **Per-symbol live pricing** — if you have a BTC position and a DOGE position open simultaneously, each shows its own live mark price from separate concurrent API fetches
-- **TP / SL auto-trigger** — the system monitors every open position every 3 seconds. When price hits your Take Profit or Stop Loss, the position closes automatically and the result is recorded
-- **ZEAL AI position advisor** — at any time, one tap sends all your open positions to ZEAL AI with the live price. ZEAL responds with a verdict on each: hold, close, or add. The verdict is displayed directly in the positions panel and persisted across sessions
-- **Trade history** — every closed trade (win or loss) is logged with entry price, exit price, PnL, PnL %, fees, leverage, open time, and close time
-- **Performance analysis** — a dedicated Analysis tab shows running statistics on your paper trading performance, with a ZEAL AI analysis button that sends your full history to the AI for a structured performance review
-- **Full persistence** — positions, balance, trade history, chart drawings, AI analysis text, and ZEAL verdicts all survive app restarts. Nothing is lost on close
-
---
-## 📊 Market Intelligence Suite  All SoSoValue Powered
-
-Beyond signals and trading, the platform runs a full crypto intelligence dashboard:
-
-- **Live Market** — real-time prices, 24H change, 7D change, market cap, volume, ATH, circulating supply and dominance for top coins
-- **BTC ETF Tracker** — live inflow and outflow monitoring for all major spot ETFs
-- **Market Heatmap** — visual tile map of the entire market, sized by cap, coloured by performance
-- **Price Ticker** — scrolling live ticker for any watchlist coin
-- **Multi-Chart** — up to 4 TradingView charts simultaneously
-- **Funding Rates** — live perpetual funding rates from Binance, Bybit, and OKX
-- **Liquidation Heatmap** — cluster map of leveraged positions across price levels
-- **Whale Tracker** — real-time large on-chain transaction feed
-- **Sentiment Dashboard** — Fear & Greed Index, social volume, and crowd psychology metrics
-- **Global Macro Overlay** — DXY, SPX, Gold, Treasury yields, and Oil overlaid with crypto
-- **On-Chain Intelligence** — exchange flows, miner behaviour, long-term holder accumulation
-- **Institutional Flow** — ETF net flows, Grayscale, MicroStrategy tracker
-- **Correlation Matrix** — coin-to-coin correlation grid for portfolio diversification
-- **Smart Alerts** — multi-condition alert builder (e.g. BTC above $70K AND volume spike AND funding negative)
-- **Strategy Backtester** — test any entry/exit rule against 1 year of historical price data
-- **Position Sizer** — risk-based position sizing calculator
-- 
-🛡️ Security Layer
-
-The security foundation that gives the platform its name:
-
-- System lock screen with master password and PIN
-- App locker, stealth mode, file encryption (AES-256, 100,000 PBKDF2 iterations)
+### 🛡️ Security Layer
+- System lock screen — master password + PIN
+- App locker, stealth mode, file encryption (AES-256 / 100,000 PBKDF2 iterations)
 - Intruder photo capture on failed unlock attempts
 - Panic lock hotkey, USB blocker, honeytrap files
 - Adaptive AI lock behaviour and threat intelligence feed
 - Remote wipe via Telegram
 
--🛠️ Tech Stack
 
-`C#` · `.NET WinForms` · `SoSoValue API` · `CoinGecko API` · `Groq / LLaMA 3.3-70B` · `TradingView Widgets` · `ffmpeg` · `Telegram Bot API` · `JSON persistence` · `PBKDF2 AES-256`
+## 🛠️ Tech Stack
+
+| Layer | Technology |
+|---|---|
+| Language | C# / .NET WinForms |
+| Market Data | SoSoValue API |
+| Price Fallback | CoinGecko API |
+| AI Moderation | Groq / LLaMA 3.3-70B |
+| Charts | TradingView Widgets |
+| Video Processing | ffmpeg |
+| Alerts | Telegram Bot API |
+| Encryption | AES-256 / PBKDF2 |
+| Persistence | JSON (local) |
 
 
-> Built solo. Built for the world.
-> X: [@web3alphazl](https://x.com/web3alphazl)
+## 🚀 Getting Started
+
+1. Clone the repo
+2. Open `SecureLockApp.sln` in Visual Studio 2022+
+3. Build in Release mode
+4. Add your SoSoValue API key in Settings on first launch
+5. Optionally add a Groq API key to enable AI content moderation on the Crypto Feed
+
+
+## 📁 Project Structure
+
+```
+SecureLockApp/
+├── SoSoValuePanel.cs        # Full crypto intelligence platform (AI Signals, ZEAL, Market)
+├── LetsTrade.cs             # Paper trading engine + ZEAL position advisor
+├── VideoFeedPanel.cs        # Crypto Feed with AI content moderation
+├── AIEducator.cs            # Built-in crypto education module
+├── OnyxCryptoDashboard.cs   # Trading dashboard
+├── OnyxCryptoVault.cs       # Encrypted crypto vault
+├── Form1.cs                 # Main application shell
+├── Licensemanager.cs        # Plan/feature gating
+├── AuthServices.cs          # Authentication
+├── TelegramService.cs       # Remote alerts & wipe
+└── EmailService.cs          # Email notifications
+```
+
+
+## 🏆 Built For
+
+**SoSoValue Buildathon** — demonstrating what is possible when the SoSoValue API is used as the intelligence backbone of a full-stack, self-learning trading platform.
+
+
+> Built solo. Built in Nigeria. Built for the world.
+> 
+> **X:** [@web3alphazl](https://x.com/web3alphazl)
